@@ -38,7 +38,7 @@ android {
 3. Add the dependencies to use the gateway sdk, please ensure to use the digio bom dependency to manage version of all imports 
 ```
 dependencies {
-    implementation(platform("com.github.digio-tech:digio-bom:v1.0.93"))
+    implementation(platform("com.github.digio-tech:digio-bom:v1.0.94"))
     implementation 'androidx.appcompat:appcompat'
     implementation 'com.google.android.material:material'
     implementation "androidx.navigation:navigation-fragment-ktx"
@@ -54,6 +54,9 @@ dependencies {
 
     implementation 'com.github.digio-tech:digio_permissions'
     implementation 'com.google.android.gms:play-services-location'
+    // OTP AUTO Read
+    implementation 'com.google.android.gms:play-services-auth-api-phone'
+    implementation 'androidx.webkit:webkit'
 
 ```
 
@@ -76,7 +79,6 @@ dependencies {
 
 7. Include Kyc phone camera sdk implementation in project
 ```
-    implementation 'com.github.digio-tech:sdk_native_camera'
     implementation 'com.github.digio-tech:image_processor'
     implementation 'androidx.exifinterface:exifinterface'
 
@@ -109,7 +111,6 @@ dependencies {
 
 10. Include Offline Kyc in project
 ```
-    implementation 'com.github.digio-tech:sdk_offlinekyc'
     implementation 'androidx.activity:activity-ktx'
     implementation 'androidx.constraintlayout:constraintlayout'
     implementation 'androidx.appcompat:appcompat'
